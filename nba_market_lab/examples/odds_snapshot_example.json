@@ -1,0 +1,25 @@
+{
+  "timestamp": "2024-02-01T23:00:00Z",
+  "previous_timestamp": "2024-02-01T22:55:00Z",
+  "next_timestamp": "2024-02-01T23:05:00Z",
+  "data": [
+    {
+      "id": "SYNTHETIC_EXAMPLE_NOT_A_REAL_EVENT",
+      "sport_key": "basketball_nba",
+      "commence_time": "2024-02-02T00:00:00Z",
+      "home_team": "Boston Celtics",
+      "away_team": "New York Knicks",
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "last_update": "2024-02-01T22:58:00Z",
+          "markets": [
+            {"key": "h2h", "last_update": "2024-02-01T22:58:00Z", "outcomes": [{"name":"Boston Celtics","price":-180},{"name":"New York Knicks","price":155}]},
+            {"key": "spreads", "last_update": "2024-02-01T22:58:00Z", "outcomes": [{"name":"Boston Celtics","price":-110,"point":-4.5},{"name":"New York Knicks","price":-110,"point":4.5}]},
+            {"key": "totals", "last_update": "2024-02-01T22:58:00Z", "outcomes": [{"name":"Over","price":-110,"point":225.5},{"name":"Under","price":-110,"point":225.5}]}
+          ]
+        }
+      ]
+    }
+  ]
+}
